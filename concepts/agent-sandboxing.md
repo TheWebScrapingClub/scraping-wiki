@@ -2,7 +2,7 @@
 name: Agent Sandboxing
 type: concept
 first_seen: 2026-06-23
-last_updated: '2026-09-09'
+last_updated: '2026-11-29'
 sources:
 - https://browser-use.com/posts/two-ways-to-sandbox-agents
 - rajibbora1965-WhatsAppCoding.md
@@ -12,6 +12,7 @@ sources:
 - stuntapi-stunt.md
 - vineetpant-customhouse.md
 - aminueza-Keyfence.md
+- jimutt-spov.md
 ---
 
 # Agent Sandboxing

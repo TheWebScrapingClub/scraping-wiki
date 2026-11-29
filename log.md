@@ -1659,3 +1659,12 @@ Appended 2 sources to existing wiki pages:
 Appended 1 sources to existing wiki pages:
 - concepts/mobile-proxy-farming.md: 1 new source
 
+
+## [2026-11-29] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- spov (tool) — spov
+
+Appended 1 sources to existing wiki pages:
+- concepts/agent-sandboxing.md: 1 new source
+

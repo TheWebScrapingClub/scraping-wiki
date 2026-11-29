@@ -1886,6 +1886,12 @@
   "name": "Spidra",
   "answer": "Spidra is an AI web scraping platform where users give a URL and describe the data they want in plain English. It handles CAPTCHA solving, proxies, rate limits, anti-bot systems, and crawling, and exports JSON or CSV or sends data to Slack, Discord, webhooks, or databases. TWSC has not tested it yet."
  },
+ "entities/spov.md": {
+  "title": "spov: run OpenCode agents in remote Modal sandboxes",
+  "description": "spov runs OpenCode agents in disposable Modal sandboxes, keeps Git tokens and API keys behind a proxy, and returns work to your checkout. Covers limits.",
+  "name": "spov",
+  "answer": "spov is a tool that runs OpenCode agents in disposable remote Modal sandboxes, connects them to your terminal, and brings their work back to your local checkout. Git tokens and model API keys stay outside the agent behind a proxy. TWSC has not tested it, and it is early-stage, supporting only OpenCode 2."
+ },
  "entities/squid.md": {
   "title": "Squid: network proxy for egress filtering and credentials",
   "description": "Squid is a network proxy server once used by IT admins to block sites. Covers egress traffic filtering, credential injection and transparent proxying.",

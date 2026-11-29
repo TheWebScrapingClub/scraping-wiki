@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-11-27
+Last updated: 2026-11-29
 
 ## Visual maps and views
 
@@ -266,6 +266,7 @@ Last updated: 2026-11-27
 - [softpasskey](entities/softpasskey.md) — softpasskey is a cross-platform command-line tool designed to register a fake passkey and log users into websites without requiring a physical security key.
 - [spidersuite](entities/spidersuite.md) — A powerful web crawler and security testing tool for penetration testers and security researchers.
 - [spidra](entities/spidra.md) — A web scraping platform that uses AI to extract data from websites.
+- [spov](entities/spov.md) — spov is a tool designed to run OpenCode agents within disposable, remote Modal sandboxes.
 - [stalker](entities/stalker.md) — Stalker is a tool designed to check and report various browser and network fingerprints for privacy and analysis.
 - [stop-bots](entities/stop-bots.md) — stop-bots is a TUI and a CLI tool written in Rust designed to configure web servers and firewalls to block malicious bots without requiring the user to hide behind a Content Delivery Network (CDN).
 - [stunt](entities/stunt.md) — stunt is a local simulator that spins up stateful, realistic stand-ins for public APIs, serving as mock or stub servers for testing purposes.
