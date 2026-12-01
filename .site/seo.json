@@ -1046,6 +1046,12 @@
   "name": "Groxy",
   "answer": "Groxy is a small Go library for building forward proxy servers, with HTTP forwarding, CONNECT tunneling for HTTPS, middleware hooks, blocking, and body transforms. For scraping, HTTPS inspection is opt-in local TLS interception and needs the Groxy CA certificate trusted; otherwise encrypted bodies stay unreadable."
  },
+ "entities/guestgate.md": {
+  "title": "GuestGate: transparent proxy gateway for VMware VMs",
+  "description": "GuestGate forces all VMware Workstation and Fusion VM traffic through an upstream proxy using tun2socks, with a kill switch and its known limitations.",
+  "name": "GuestGate",
+  "answer": "GuestGate is a transparent proxy gateway for VMware Workstation and Fusion virtual machines that forces all VM traffic through an upstream proxy using tun2socks, with traffic recording and TLS decryption. It has not been tested by TWSC, and it will not stop a VM that is manually switched to NAT or bridged mode."
+ },
  "entities/guestlist-tools.md": {
   "title": "guestlist-tools: check if AI agents can access a site",
   "description": "Free Python library and HTTP API that grades domains green, yellow, orange or red for AI browser agent access against Cloudflare, Akamai, DataDome and more.",

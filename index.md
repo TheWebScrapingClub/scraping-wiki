@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 
 ## Visual maps and views
 
@@ -187,6 +187,7 @@ Last updated: 2026-11-29
 - [google-search-guard-vm-reversing](entities/google-search-guard-vm-reversing.md) — MIT Node.js toolkit (Ihar Kazlouski, Aug 2026) that tears down Google SearchGuard offline: a Proxy probe that lists every browser property the challenge reads, and a VM pipeline that lifts the interpreter, profiles opcodes, traces execution and recovers the plaintext record before SG_SS encryption. Does not generate tokens.
 - [goscrapy](entities/goscrapy.md) — A high-performance web scraping framework for Go, designed with the familiar architecture of Python'
 - [groxy](entities/groxy.md) — Groxy is a small Go library designed for building forward proxy servers.
+- [guestgate](entities/guestgate.md) — GuestGate is a transparent proxy gateway designed for VMware Workstation and Fusion virtual machines.
 - [guestlist-tools](entities/guestlist-tools.md) — guestlist is a free Python library and HTTP API designed to check whether AI agents and computer-use agents can access specific websites.
 - [hn-attention-cliff](entities/hn-attention-cliff.md) — hn-attention-cliff is a repository containing the scraper, analysis, and data used to measure the half-life of Show HN launches on Hacker News.
 - [hodor](entities/hodor.md) — Hodor is a tiny reverse proxy written in Rust designed to gate web applications behind a single shared password.
