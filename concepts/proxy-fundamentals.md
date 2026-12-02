@@ -2,7 +2,7 @@
 name: proxy-fundamentals
 type: concept
 first_seen: 2022-09-11
-last_updated: '2026-12-01'
+last_updated: '2026-12-02'
 sources:
 - everything-about-proxies.md
 - choosing-proxy-provider-scraping.md
@@ -75,6 +75,7 @@ sources:
 - zenkdom-reverse-socks-go.md
 - zenkdom-php-webvpn.md
 - threatexpert-GuestGate.md
+- log-snowflake-on-a-pi-3.md
 ---
 
 # Proxy Fundamentals

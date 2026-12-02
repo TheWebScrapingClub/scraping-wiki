@@ -1310,6 +1310,12 @@
   "name": "MeshScrape",
   "answer": "MeshScrape is a service that offers a distributed, peer-to-peer IP network of real residential devices for web scraping, meant to avoid blocks and rate limits. You send a target URL through a REST API or SDK and get back HTML or JSON, though TWSC has not tested it yet."
  },
+ "entities/microsoft-entra-id.md": {
+  "title": "Microsoft Entra ID: CAPTCHA on SMS and voice MFA",
+  "description": "Microsoft Entra ID adds risk-based CAPTCHA to SMS and voice MFA. Covers the trigger, the arkoselabs.com endpoints on TCP 443 and firewall issues.",
+  "name": "Microsoft Entra ID",
+  "answer": "Microsoft Entra ID is Microsoft's identity and access management service, now adding risk-based CAPTCHA checks to SMS and voice MFA for attempts flagged as automated fraud. The page reports no scraping tests. Restrictive firewalls or proxies can block the challenge unless outbound HTTPS on TCP 443 to arkoselabs.com endpoints is allowed."
+ },
  "entities/midnight-mimosa-malware.md": {
   "title": "Midnight Mimosa malware: Android firmware proxies",
   "description": "Midnight Mimosa is malware preinstalled in firmware of low-cost MediaTek Android phones. Covers ad fraud, silent installs, and residential proxy use.",
@@ -1742,6 +1748,12 @@
   "name": "sandbox-proxy",
   "answer": "sandbox-proxy is a stdlib-only Go forward proxy that injects real credentials, such as GitHub or npm tokens, into outbound requests so sandboxed code can use them without seeing them. It intercepts HTTPS using a generated CA, speaks HTTP/1.1 only, and has not yet been tested by TWSC."
  },
+ "entities/scourjet.md": {
+  "title": "ScourJet: tool that describes data and links values",
+  "description": "ScourJet is a tool that describes data and returns datasets with values linked to their pages. TWSC has not tested it yet.",
+  "name": "ScourJet",
+  "answer": "ScourJet is a tool described as able to describe data and provide datasets with values linked to their pages. It appears in a source test of headless browsers for scraping and AI agents, but its workings are not detailed and TWSC has not tested it, so there is no result to report."
+ },
  "entities/scrapegraphai.md": {
   "title": "ScrapeGraphAI: LLM scraping library, tested results",
   "description": "ScrapeGraphAI graph types and LLM options, tests on Net-A-Porter, TripAdvisor, GitHub and BBC, a 100-URL cost run, and limits like hallucinated prices.",
@@ -1855,6 +1867,12 @@
   "description": "Smartproxy Site Unblocker at $12/GB: scored 80/100 in Hands-On #4, passed Cloudflare, DataDome, PerimeterX, and reached 92% on Kasada in 2024 tests.",
   "name": "Smartproxy Site Unblocker",
   "answer": "Smartproxy Site Unblocker is Smartproxy's managed anti-bot bypass API, priced at $12/GB during testing, below Oxylabs at $15/GB. It scored 80/100 in 2023, passing Cloudflare, DataDome, and PerimeterX but failing Kasada, then reached 92/100 on Kasada in June 2024, the lowest of the passing providers."
+ },
+ "entities/snowflake.md": {
+  "title": "Snowflake: Tor proxy for bypassing censorship on a Pi",
+  "description": "Snowflake lets users in censored regions reach Tor through volunteers' bandwidth. Covers a Raspberry Pi setup, its low resource use and memory restarts.",
+  "name": "Snowflake",
+  "answer": "Snowflake is a proxy that lets users in censored regions reach Tor through a volunteer's internet connection. For scraping, TWSC has not tested it. The source describes low resource use on a Raspberry Pi, though the device restarted when memory passed 95%, and the bundled version may not work for users in Russia."
  },
  "entities/socklight.md": {
   "title": "sockLight: SOCKS5 dev proxy with live TUI to block traffic",

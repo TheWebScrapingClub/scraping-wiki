@@ -1677,3 +1677,16 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/proxy-fundamentals.md: 1 new source
 
+
+## [2026-12-02] update | Pass 3 source linking
+
+Created 3 new entity pages from orphan RELEVANT news:
+- scourjet (tool) — ScourJet
+- snowflake (tool) — Snowflake
+- microsoft-entra-id (anti-bot) — Microsoft Entra ID
+
+Appended 3 sources to existing wiki pages:
+- concepts/bot-detection.md: 1 new source
+- concepts/proxy-fundamentals.md: 1 new source
+- concepts/webdriver-vs-cdp-vs-bidi.md: 1 new source
+

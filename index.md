@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Visual maps and views
 
@@ -43,6 +43,7 @@ Last updated: 2026-12-01
 - [jscrambler](entities/jscrambler.md) — Jscrambler is a service that provides JavaScript client-side security by obfuscating code and preventing real-time debugging and tampering.
 - [Kasada](entities/kasada.md) — Australian company. 429 signature. Hardware fingerprinting. Zero-trust first-request philosophy.
 - [llm-shield-proxy](entities/llm-shield-proxy.md) — LLM-Shield-Proxy is a stateless, zero-latency reverse proxy designed for real-time Personally Identifiable Information (PII) redaction within Large Language Model (LLM) streams.
+- [microsoft-entra-id](entities/microsoft-entra-id.md) — Microsoft Entra ID is Microsoft's identity and access management service that is implementing new defenses against automated fraud.
 - [midnight-mimosa-malware](entities/midnight-mimosa-malware.md) — Midnight Mimosa is a malware campaign discovered on low-cost Android smartphones where malicious software is embedded directly into the device's firmware during the manufacturing process.
 - [PerimeterX (HUMAN Bot Defender)](entities/perimeterx.md) — Now HUMAN Security. More IP-focused than fingerprint-focused (as of 2023). Scrapy Impersonate documented as a working bypass (2024).
 - [powblock](entities/powblock.md) — POWBlock is a simple, high-performance, zero-dependency, system/stack-agnostic Proof of Work microservice designed to act as a defense gate against AI scrapers, bots, and DDoS attacks.
@@ -252,6 +253,7 @@ Last updated: 2026-12-01
 - [roxy](entities/roxy.md) — Roxy is a feature-rich RSS proxy written in Go that is designed to combine multiple RSS feeds into a single, queryable feed.
 - [runo](entities/runo.md) — Runo is an open-source tool designed to extract structured, typed JSON from any URL based on a schema defined by the user.
 - [rustwright](entities/rustwright.md) — Rustwright is a browser automation library designed for Python and Node.js that maintains the familiar Playwright API while driving Chromium using a native Rust engine.
+- [scourjet](entities/scourjet.md) — ScourJet is a tool described as being able to describe data and provide datasets with values linked to their pages.
 - [ScrapeGraphAI](entities/scrapegraphai.md) — LLM-powered scraping library and commercial API. Non-deterministic, best for horizontal multi-site extraction.
 - [scrapingduck](entities/scrapingduck.md) — A scraping API that handles IP rotation, JavaScript rendering, and provides a free tier for web scra
 - [scrapingsandbox](entities/scrapingsandbox.md) — A web scraping sandbox for learning and testing web scraping techniques.
@@ -263,6 +265,7 @@ Last updated: 2026-12-01
 - [shomei](entities/shomei.md) — Shomei is a Rust-based authentication proxy designed for both HTTP and TCP traffic.
 - [simple-selenium-chrome-crawler](entities/simple-selenium-chrome-crawler.md) — A Python script that uses Selenium and Chrome to crawl web pages and extract links.
 - [slick-search-engine](entities/slick-search-engine.md) — Slick is a customizable search engine designed to give users control over their search results.
+- [snowflake](entities/snowflake.md) — Snowflake is a proxy that allows users in censored regions to access Tor through another user's internet connection.
 - [socks5-bridge](entities/socks5-bridge.md) — `socks5-bridge` is a local HTTP-to-SOCKS5 proxy bridge designed for Chrome.
 - [softpasskey](entities/softpasskey.md) — softpasskey is a cross-platform command-line tool designed to register a fake passkey and log users into websites without requiring a physical security key.
 - [spidersuite](entities/spidersuite.md) — A powerful web crawler and security testing tool for penetration testers and security researchers.
