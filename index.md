@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
 
 ## Visual maps and views
 
@@ -155,6 +155,7 @@ Last updated: 2026-12-02
 - [botdeflector-solver-chrome-extension](entities/botdeflector-solver-chrome-extension.md) — The BotDeflector Solver Chrome Extension is a tool designed to automatically detect and solve the BotDeflector captcha.
 - [browser-use](entities/browser-use.md) — Cloud browser automation with a low-level Chromium fork for stealth. Fully headless (81% block avoidance). Cloud runs one Firecracker microVM per session on regular EC2; $0.02/browser-hour, <400ms VM cold start.
 - [bytecode-traversal](entities/bytecode-traversal.md) — Bytecode Traversal is a method for disassembling virtual machine bytecode.
+- [caelix](entities/caelix.md) — Caelix is an API that generates social media cards deterministically.
 - [camoufox](entities/camoufox.md) — Custom Firefox build. Best performer on strict Cloudflare/DataDome configs. Bypasses reCAPTCHA v3 (2025).
 - [canvas-fingerprint-defender](entities/canvas-fingerprint-defender.md) — A browser extension that defends against canvas fingerprinting.
 - [cfsolve](entities/cfsolve.md) — cfsolve is a Rust library and command line tool designed to solve Cloudflare Turnstile widgets and challenge pages without requiring a full headless browser.
@@ -231,6 +232,7 @@ Last updated: 2026-12-02
 - [playwright](entities/playwright.md) — Microsoft browser automation. Detectable by default, patchable via Patchright/Undetected Playwright.
 - [pqcrypta-proxy](entities/pqcrypta-proxy.md) — PQCrypta Proxy is a Layer-7 reverse proxy written in Rust that supports HTTP/1.1, HTTP/2, HTTP/3/QUIC, and WebTransport.
 - [propylea](entities/propylea.md) — Propylea is a sovereign, ultra-low-memory L7 reverse proxy, multi-domain SNI TLS multiplexer, and active perimeter defense gateway written in pure Rust.
+- [proxea](entities/proxea.md) — Proxea is a self-hosted defensive edge proxy designed to be untraceable by attackers.
 - [proxelar](entities/proxelar.md) — A Rust-based MITM proxy for intercepting and modifying HTTP/HTTPS traffic.
 - [proxy-benchmark](entities/proxy-benchmark.md) — `proxy-benchmark` is a measurement harness designed to test various combinations of proxies, browser engines, and scraping targets to diagnose request failures.
 - [proxy-scraper-cli](entities/proxy-scraper-cli.md) — proxy-scraper-cli is a command-line tool written in Python designed to scrape and verify free HTTP, SOCKS4, and SOCKS5 proxies.
@@ -273,6 +275,7 @@ Last updated: 2026-12-02
 - [spov](entities/spov.md) — spov is a tool designed to run OpenCode agents within disposable, remote Modal sandboxes.
 - [stalker](entities/stalker.md) — Stalker is a tool designed to check and report various browser and network fingerprints for privacy and analysis.
 - [stop-bots](entities/stop-bots.md) — stop-bots is a TUI and a CLI tool written in Rust designed to configure web servers and firewalls to block malicious bots without requiring the user to hide behind a Content Delivery Network (CDN).
+- [streamable](entities/streamable.md) — `streamable` is a Python library that provides a lazy, fluent interface for processing iterables concurrently.
 - [stunt](entities/stunt.md) — stunt is a local simulator that spins up stateful, realistic stand-ins for public APIs, serving as mock or stub servers for testing purposes.
 - [supercrawl](entities/supercrawl.md) — SuperCrawl is an open-source web crawler implemented in the Rust programming language.
 - [supreme-bot](entities/supreme-bot.md) — A Supreme bot is a tool designed to automate the process of purchasing items from the Supreme website.

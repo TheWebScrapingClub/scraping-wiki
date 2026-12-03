@@ -1690,3 +1690,16 @@ Appended 3 sources to existing wiki pages:
 - concepts/proxy-fundamentals.md: 1 new source
 - concepts/webdriver-vs-cdp-vs-bidi.md: 1 new source
 
+
+## [2026-12-03] update | Pass 3 source linking
+
+Created 3 new entity pages from orphan RELEVANT news:
+- caelix (tool) — Caelix
+- streamable (library) — streamable
+- proxea (tool) — proxea
+
+Appended 3 sources to existing wiki pages:
+- concepts/api-scraping.md: 1 new source
+- concepts/bot-detection.md: 1 new source
+- concepts/llm-scraping.md: 1 new source
+

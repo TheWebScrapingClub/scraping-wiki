@@ -2,7 +2,7 @@
 name: llm-scraping
 type: concept
 first_seen: 2024-05-30
-last_updated: '2026-10-29'
+last_updated: '2026-12-03'
 sources:
 - scraping-with-llms-gpt-vision.md
 - how-to-use-llms-in-scraping.md
@@ -28,6 +28,7 @@ sources:
 - driftwatchproxy-com.md
 - RayenMlayeh-jevcrawl.md
 - lumi-geo-pages-dev.md
+- caelix-tech.md
 ---
 
 # LLM Scraping

@@ -2,7 +2,7 @@
 name: API Scraping
 type: concept
 first_seen: 2022-09-04
-last_updated: '2026-11-09'
+last_updated: '2026-12-03'
 sources:
 - apis-in-web-scraping.md
 - scraping-apis-with-bearer-token.md
@@ -20,6 +20,7 @@ sources:
 - anatomy-of-a-supreme-bot-part-1.md
 - anatomy-of-a-supreme-bot-part-2.md
 - blog-using-icloud-subscription-as-its-best.md
+- amc-graphql-introspection.md
 ---
 
 # API Scraping

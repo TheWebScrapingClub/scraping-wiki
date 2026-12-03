@@ -698,6 +698,12 @@
   "name": "Bytecode Traversal",
   "answer": "Bytecode Traversal is a static method for disassembling virtual machine bytecode by following jumps recursively and producing readable pseudocode without running the code. For scrapers facing VM-based JavaScript obfuscation it only disassembles reachable code, though it can still bloat on impossible branches, and TWSC has not tested it."
  },
+ "entities/caelix.md": {
+  "title": "Caelix: API that generates social media cards via URL",
+  "description": "Caelix generates social media cards from a URL or JSON payload, with 13 layouts, 10 design styles and 5 platform ratios. Not yet tested by TWSC.",
+  "name": "Caelix",
+  "answer": "Caelix is an API that generates social media cards deterministically from a URL or JSON payload, as an alternative to memory-heavy headless browser clusters. It offers 13 layouts, 10 design styles, and 5 platform aspect ratios, with pricing by unique renders per month. TWSC has not tested it yet."
+ },
  "entities/camoufox-reverse.md": {
   "title": "camoufox-reverse: Camoufox fork that traces DOM reads",
   "description": "Camoufox fork with an engine-level PropertyTracer that logs DOM getters a page reads. Covers setup, limits, and a Datadome trace on leboncoin.fr.",
@@ -1526,6 +1532,12 @@
   "name": "Propylea",
   "answer": "Propylea is a Rust L7 reverse proxy, multi-domain SNI TLS multiplexer, and perimeter defense gateway that holds RSS under 15 MB. Its phylax-based pipeline checks request paths against an in-memory threat trie and serves stealth 404 responses to automated crawlers. TWSC has not tested it yet."
  },
+ "entities/proxea.md": {
+  "title": "Proxea: self-hosted edge proxy with WAF and IP banning",
+  "description": "proxea is a self-hosted defensive proxy that answers attackers with byte-identical Nginx 404s. Covers WAF, per-IP scoring, nftables bans and proof-of-work.",
+  "name": "Proxea",
+  "answer": "Proxea is a self-hosted defensive edge proxy that hides itself by answering malicious requests with byte-identical stock Nginx 404 pages, a decoy welcome page, or a closed connection. For scrapers, it combines a WAF, per-IP behavior scoring, honeypot paths, a proof-of-work challenge, and nftables bans. TWSC has not tested it yet."
+ },
  "entities/proxelar.md": {
   "title": "Proxelar: Rust MITM proxy with Lua scripting and TUI",
   "description": "proxelar is a Rust MITM proxy that intercepts HTTP/HTTPS traffic, with Lua scripting, a TUI and a web GUI, in forward and reverse proxy modes. Not yet tested.",
@@ -1939,6 +1951,12 @@
   "description": "Stratum proxy forwards miner traffic to a pool and computes share difficulty from rebuilt block headers. Works with Bitaxe, NerdMiner, ESP32, cpuminer.",
   "name": "Stratum proxy",
   "answer": "Stratum proxy is a component for home solo Bitcoin mining that sits between miners such as Bitaxe, NerdMiner, ESP32 boards, and cpuminer and a Stratum V1 pool. It forwards traffic unchanged, computes each share's difficulty, and fails over to a backup pool. TWSC has not tested it for scraping."
+ },
+ "entities/streamable.md": {
+  "title": "streamable: lazy concurrent iterable pipelines in Python",
+  "description": "streamable is a Python library for chaining lazy operations on sync and async iterables: batching, buffering, rate limiting, error handling and close().",
+  "name": "streamable",
+  "answer": "streamable is a Python library that wraps sync and async iterables in a lazy, chainable pipeline with batching, buffering, rate limiting, and error handling. For scrapers, it can run concurrent work while capping in-flight elements, and its iterators can be closed to stop spawned tasks. TWSC has not tested it yet."
  },
  "entities/stunt.md": {
   "title": "stunt: local mock servers that simulate public APIs",

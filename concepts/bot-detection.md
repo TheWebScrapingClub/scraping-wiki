@@ -2,7 +2,7 @@
 name: Bot Detection
 type: concept
 first_seen: 2024-01-01
-last_updated: '2026-12-02'
+last_updated: '2026-12-03'
 sources:
 - dbi-everything-about-user-agent.md
 - https://konstantinlebedev.com/bypassing-automated-traffic-detection/
@@ -46,6 +46,7 @@ sources:
 - blog-how-to-bypass-x-twitter-login.md
 - blog-how-to-bypass-roblox-captchav2.md
 - news-microsoft-microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fr.md
+- proxea-proxea.md
 ---
 
 # Bot Detection
