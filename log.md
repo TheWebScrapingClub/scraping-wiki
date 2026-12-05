@@ -1703,3 +1703,10 @@ Appended 3 sources to existing wiki pages:
 - concepts/bot-detection.md: 1 new source
 - concepts/llm-scraping.md: 1 new source
 
+
+## [2026-12-05] update | Pass 3 source linking
+
+Appended 2 sources to existing wiki pages:
+- concepts/web-unblockers.md: 1 new source
+- entities/snowflake.md: 1 new source
+

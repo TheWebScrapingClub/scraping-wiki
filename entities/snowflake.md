@@ -3,9 +3,10 @@ name: snowflake
 type: entity
 category: tool
 first_seen: 2026-12-02
-last_updated: 2026-12-02
+last_updated: '2026-12-05'
 sources:
-  - log-snowflake-on-a-pi-3.md
+- log-snowflake-on-a-pi-3.md
+- snowflake-torproject-org.md
 ---
 
 # Snowflake

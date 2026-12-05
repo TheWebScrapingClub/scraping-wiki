@@ -2,7 +2,7 @@
 name: Web Unblockers
 type: concept
 first_seen: 2023-04-06
-last_updated: '2026-11-09'
+last_updated: '2026-12-05'
 sources:
 - hands-on-2-testing-the-new-zyte-api.md
 - testing-smartproxy-site-unblocker.md
@@ -22,6 +22,7 @@ sources:
 - mozprox-io.md
 - blog-best-antibot-bypass-api.md
 - blog-bypass-api-vs-headless-browser.md
+- snowflake-torproject-org.md
 ---
 
 # Web Unblockers
