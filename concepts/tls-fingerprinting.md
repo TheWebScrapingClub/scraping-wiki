@@ -2,7 +2,7 @@
 name: tls-fingerprinting
 type: concept
 first_seen: 2017-01-01
-last_updated: '2026-11-22'
+last_updated: '2026-12-06'
 sources:
 - bypass-akamai-bot-protection.md
 - https://konstantinlebedev.com/bypassing-automated-traffic-detection/
@@ -20,6 +20,7 @@ sources:
 - North-web-dev-impersonate-http.md
 - realsirjoe-relinos.md
 - PQCrypta-pqcrypta-proxy.md
+- blog-posts-curl-cffi-web-scraping.md
 ---
 
 # TLS Fingerprinting

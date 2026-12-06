@@ -3,18 +3,19 @@ name: curl-cffi
 type: entity
 category: library
 first_seen: 2023-10-08
-last_updated: 2026-04-22
+last_updated: '2026-12-06'
 sources:
-  - three-web-scraping-tools-just-discovered.md
-  - hybrid-scraping-camoufox-curl-cffi.md
-  - the-stealth-stack-web-scraping.md
-  - bypass-akamai-bot-protection.md
-  - the-lab-29-bypass-cloudflare-bot.md
-  - bypassing-akamai-for-free.md
-  - hrequests-bypass-akamai-with-python.md
-  - faster-web-scraping-with-http3.md
-  - http-caching-scraping.md
-  - how-to-get-data-from-polymarket-fast.md
+- three-web-scraping-tools-just-discovered.md
+- hybrid-scraping-camoufox-curl-cffi.md
+- the-stealth-stack-web-scraping.md
+- bypass-akamai-bot-protection.md
+- the-lab-29-bypass-cloudflare-bot.md
+- bypassing-akamai-for-free.md
+- hrequests-bypass-akamai-with-python.md
+- faster-web-scraping-with-http3.md
+- http-caching-scraping.md
+- how-to-get-data-from-polymarket-fast.md
+- blog-posts-curl-cffi-web-scraping.md
 ---
 
 # curl-cffi

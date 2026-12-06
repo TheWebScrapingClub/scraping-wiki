@@ -1710,3 +1710,10 @@ Appended 2 sources to existing wiki pages:
 - concepts/web-unblockers.md: 1 new source
 - entities/snowflake.md: 1 new source
 
+
+## [2026-12-06] update | Pass 3 source linking
+
+Appended 2 sources to existing wiki pages:
+- concepts/tls-fingerprinting.md: 1 new source
+- entities/curl-cffi.md: 1 new source
+
