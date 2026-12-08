@@ -1717,3 +1717,14 @@ Appended 2 sources to existing wiki pages:
 - concepts/tls-fingerprinting.md: 1 new source
 - entities/curl-cffi.md: 1 new source
 
+
+## [2026-12-08] update | Pass 3 source linking
+
+Created 2 new entity pages from orphan RELEVANT news:
+- exit-signs (tool) — Exit Signs
+- fiber-gateway (tool) — Fiber Gateway
+
+Appended 2 sources to existing wiki pages:
+- concepts/http-performance.md: 1 new source
+- concepts/mobile-proxy-farming.md: 1 new source
+

@@ -2,7 +2,7 @@
 name: HTTP Performance in Scraping
 type: concept
 first_seen: 2022-11-08
-last_updated: '2026-06-25'
+last_updated: '2026-12-08'
 sources:
 - faster-web-scraping-with-http3.md
 - http-caching-scraping.md
@@ -17,6 +17,7 @@ sources:
 - p-partial-content-web-crawling-using.md
 - posts-crawlerhtml.md
 - nicfio-Scraper.md
+- fiber-net-gateway-fiber-gateway-cpp.md
 ---
 
 # HTTP Performance in Scraping

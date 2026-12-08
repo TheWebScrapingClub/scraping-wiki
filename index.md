@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Visual maps and views
 
@@ -176,9 +176,11 @@ Last updated: 2026-12-06
 - [elcapture](entities/elcapture.md) — elcapture is a native HTTPS debugging proxy designed for Mac users.
 - [envoy](entities/envoy.md) — Envoy is an infrastructure component discussed in the context of Reddit's feed serving path.
 - [esp32](entities/esp32.md) — The ESP32 functions as the hardware endpoint in an MQTT TCP proxy setup.
+- [exit-signs](entities/exit-signs.md) — "Exit Signs" is a research paper that investigates the backhaul infrastructure of user-installed residential proxies (RESIP).
 - [facebookexternalhit](entities/facebookexternalhit.md) — A specific user agent string used by the Facebook crawler to retrieve information about shared conte
 - [feedstock](entities/feedstock.md) — A high-performance web crawler and scraper for TypeScript, powered by Bun and Playwright.
 - [fender](entities/fender.md) — fender is a transparent Docker Unix socket proxy designed to eliminate the lock-in to the implicit Docker Hub registry.
+- [fiber-gateway](entities/fiber-gateway.md) — Fiber Gateway is a C++23 framework designed for building high-performance gateways, reverse proxies, and asynchronous network services.
 - [fingerprinterjs](entities/fingerprinterjs.md) — FingerprinterJS v2.0 is a browser fingerprinting and bot detection tool.
 - [fpscanner](entities/fpscanner.md) — A lightweight browser fingerprinting library for bot detection.
 - [ghost-cursor](entities/ghost-cursor.md) — Bezier/Fitts's Law mouse movement for Playwright. OxyMouse is a newer alternative with Gaussian and Perlin noise options.

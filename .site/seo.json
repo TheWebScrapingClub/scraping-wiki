@@ -920,6 +920,12 @@
   "name": "ESP32",
   "answer": "ESP32 is the Wi-Fi microcontroller that serves as the hardware endpoint in an MQTT TCP proxy setup, receiving commands over MQTT and opening real TCP sockets to the target server. Its limited resources cap simultaneous connections, so it is a poor fit for multiple tabs, and TWSC has not tested it."
  },
+ "entities/exit-signs.md": {
+  "title": "Exit Signs: detecting residential proxy exits via backhaul",
+  "description": "Research paper that reverse-engineered 17 residential proxy providers and found 3,900 backhaul IPs, used to detect RESIP exits in network flow data.",
+  "name": "Exit Signs",
+  "answer": "Exit Signs is a research paper on the backhaul infrastructure of user-installed residential proxies, built from reverse-engineering exit software from 17 providers. It gives network operators a dynamic list of 3,900 backhaul IP addresses for spotting RESIP exits in flow data, which matters to scrapers because it makes this traffic detectable. TWSC has not tested it."
+ },
  "entities/f5-bot-defense.md": {
   "title": "F5 Bot Defense: behavioral AI detection and testing",
   "description": "F5 Bot Defense (ex-Shape Security): behavioral AI detection with no visible challenge, and how it fared in the anti-detect matrix and the Nimble browser test.",
@@ -949,6 +955,12 @@
   "description": "fender is a transparent Docker Unix socket proxy that registers as a Docker context and rewrites image pulls to a custom registry, with no Dockerfile changes.",
   "name": "fender",
   "answer": "fender is a transparent Docker Unix socket proxy that removes the lock-in to the implicit Docker Hub registry without changes to Dockerfiles, CI scripts, or CLI habits. It rewrites pulls such as docker.io/library/nginx:latest to a custom registry, but TWSC has not tested it yet."
+ },
+ "entities/fiber-gateway.md": {
+  "title": "Fiber Gateway: C++23 reverse proxy with HTTP/3 and QUIC",
+  "description": "Fiber Gateway is a C++23 framework for reverse proxies: epoll coroutines, TLS 1.2/1.3, QUIC, HTTP/1.1-3, WebSockets and a scripting VM. Not yet tested.",
+  "name": "Fiber Gateway",
+  "answer": "Fiber Gateway is a C++23 framework for building high-performance gateways, reverse proxies, and asynchronous network services, with in-tree support for HTTP/1.1-3, QUIC, TLS, and WebSockets. It has not been tested by TWSC, so there are no scraping results yet, and it is mainly relevant to someone building proxy infrastructure."
  },
  "entities/fingerprinterjs.md": {
   "title": "FingerprinterJS: browser fingerprinting and bot detection",

@@ -2,7 +2,7 @@
 name: Mobile Proxy Farming
 type: concept
 first_seen: 2023-01-15
-last_updated: '2026-11-27'
+last_updated: '2026-12-08'
 sources:
 - mobile-proxy-raspberry.md
 - building-mobile-proxy-farm.md
@@ -13,6 +13,7 @@ sources:
 - news-security-hackers-infect-android-car-head-units-with-proxy-botnet-malware.md
 - security-2026-11-05-the-white-house-is-apparently-a-popular-residential-proxy-ex.md
 - blog-one-in-25-starlink-ips-is-a-residential-proxy.md
+- abs-261207426.md
 ---
 
 # Mobile Proxy Farming
