@@ -1988,6 +1988,12 @@
   "name": "Supreme bot",
   "answer": "Supreme bot is a tool that automates buying items from the Supreme website by using the mobile endpoints instead of parsing the page DOM. It finds an item ID in the mobile_stock.json endpoint, then adds to cart and checks out. TWSC has not tested it yet."
  },
+ "entities/sytrafficmonitor.md": {
+  "title": "SyTrafficMonitor: MikroTik router traffic dashboard",
+  "description": "Dashboard that runs on MikroTik routers to monitor Ethernet traffic, VLANs and PPPoE, with usage history and alerts. Covers requirements and RSC install.",
+  "name": "SyTrafficMonitor",
+  "answer": "SyTrafficMonitor is a dashboard that runs directly on MikroTik routers, showing live Ethernet traffic, VLAN and PPPoE tracing, usage history, and router alerts. It needs RouterOS 7.25 or later, with Web Proxy, Scheduler, and TCP port 8082. It is a network monitoring tool, not a scraping tool, and TWSC has not tested it."
+ },
  "entities/tadpole.md": {
   "title": "Tadpole: declarative language for modular web scrapers",
   "description": "Tadpole is a language for declarative, modular scraping code that hides browser interaction. Covers module imports, a CLI example on Redfin and KDL syntax.",
