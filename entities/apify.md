@@ -3,9 +3,10 @@ name: apify
 type: entity
 category: tool
 first_seen: 2026-11-01
-last_updated: 2026-11-01
+last_updated: '2026-12-10'
 sources:
-  - tianjun588-llm-web-scraping-benchmark.md
+- tianjun588-llm-web-scraping-benchmark.md
+- build-vs-buy-web-scraping.md
 ---
 
 # Apify

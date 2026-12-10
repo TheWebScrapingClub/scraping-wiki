@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 ## Visual maps and views
 
@@ -163,6 +163,7 @@ Last updated: 2026-12-09
 - [cheerio](entities/cheerio.md) — A library used in the Node.js environment for parsing HTML and extracting data from web pages.
 - [childflow](entities/childflow.md) — childflow is a per-command-tree network sandbox designed for Linux environments.
 - [clashmax](entities/clashmax.md) — ClashMax is a native macOS graphical client built with SwiftUI that serves as a Mihomo proxy client.
+- [cloudflare-workers](entities/cloudflare-workers.md) — Cloudflare Workers is a serverless platform that allows users to deploy scripts on Cloudflare's global network.
 - [cloudgrip](entities/cloudgrip.md) — CloudGrip is a lightweight, self-hosted AI proxy gateway and dashboard developed using Node.js, Express, and SQLite.
 - [coorl](entities/coorl.md) — Curl-compatible CLI that mimics Chrome's TLS (JA3/JA4) fingerprint. No browser, no JS. TLS-layer only. Narrower CLI peer to curl-cffi (by Konstantin Lebedev).
 - [crawl4ai](entities/crawl4ai.md) — An open-source web crawler and scraper for LLM-friendly Markdown output.

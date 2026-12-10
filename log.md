@@ -1737,3 +1737,14 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/proxy-fundamentals.md: 1 new source
 
+
+## [2026-12-10] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- cloudflare-workers (tool) — Cloudflare Workers
+
+Appended 3 sources to existing wiki pages:
+- concepts/scraping-economics.md: 1 new source
+- concepts/web-unblockers.md: 1 new source
+- entities/apify.md: 1 new source
+

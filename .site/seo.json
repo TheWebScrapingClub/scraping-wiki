@@ -794,6 +794,12 @@
   "name": "Cloudflare Bot Management",
   "answer": "Cloudflare Bot Management is the heading of a page whose text actually describes BotScope, a platform that audits a site's anti-bot and anti-agent defenses, including challenge checks such as Turnstile, behavior patterning, network-level logging, and honeypot fake content. TWSC has not tested it, so scrapers have no reported block or bypass results here."
  },
+ "entities/cloudflare-workers.md": {
+  "title": "Cloudflare Workers: edge scripts and origin WAF bypass",
+  "description": "Serverless JavaScript on Cloudflare's edge. Covers request interception, how Workers can bypass origin WAF and rate limits, and the URL-only limit.",
+  "name": "Cloudflare Workers",
+  "answer": "Cloudflare Workers is a serverless platform that runs JavaScript on Cloudflare's edge network, where scripts can inspect, modify, or block requests. A Worker forwarding to an origin can pass an allowlist of Cloudflare IPs and skip WAF, bot management, and rate limiting, though it only fetches URLs, not raw IPs, and TWSC has not tested it."
+ },
  "entities/cloudflare.md": {
   "title": "Cloudflare: bot detection layers and what bypasses them",
   "description": "Cloudflare's TLS fingerprinting, JSD, Turnstile and bot scoring, plus tests on Harrods and Indeed with Camoufox, Patchright, Botasaurus and unblockers.",
