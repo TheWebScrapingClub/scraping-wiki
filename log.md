@@ -1748,3 +1748,12 @@ Appended 3 sources to existing wiki pages:
 - concepts/web-unblockers.md: 1 new source
 - entities/apify.md: 1 new source
 
+
+## [2026-12-12] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- aizen (tool) — aizen
+
+Appended 1 sources to existing wiki pages:
+- concepts/tls-fingerprinting.md: 1 new source
+

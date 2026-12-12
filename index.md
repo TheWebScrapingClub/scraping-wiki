@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-10
+Last updated: 2026-12-12
 
 ## Visual maps and views
 
@@ -146,6 +146,7 @@ Last updated: 2026-12-10
 - [agent-web-crawlers](entities/agent-web-crawlers.md) — Agent web crawlers are named bots and agents designed to probe, grade, index, and scrape endpoints for various purposes.
 - [ai-page-audit-tool](entities/ai-page-audit-tool.md) — The AI Page Audit Tool is a free utility designed to assess a webpage's suitability for being read and quoted by large language models such as ChatGPT, Claude, Perplexity, and Google AI.
 - [aiohttp](entities/aiohttp.md) — AIOHTTP is an asynchronous HTTP Client/Server for asyncio and Python, used for creating bots and scr
+- [aizen](entities/aizen.md) — Aizen is a Rust-based infrastructure designed for deploying and measuring post-quantum TLS (Transport Layer Security) on existing systems.
 - [Algolia](entities/algolia.md) — Client-side search API. EndClothing full catalog with no anti-bot despite Akamai on site.
 - [AnyCrawl](entities/anycrawl.md) — MIT-licensed LLM-ready scraping API. JSON extraction mode, MCP server. No anti-bot bypass. Comparable to FireCrawl.
 - [apiaxess](entities/apiaxess.md) — apiaxess is an open-source tool designed to capture, analyze, and interact with APIs from both mobile and web applications.

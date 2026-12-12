@@ -560,6 +560,12 @@
   "name": "AIOHTTP",
   "answer": "AIOHTTP is an asynchronous HTTP client and server library for Python's asyncio, identifiable by a default user agent like Python/3.x aiohttp/3.x.x. Scrapers and bots use it to send many requests in parallel, though TWSC has not yet tested it against any protected sites."
  },
+ "entities/aizen.md": {
+  "title": "Aizen: Rust post-quantum TLS scanner and gateway",
+  "description": "Aizen is a Rust toolkit for deploying and measuring post-quantum TLS. Covers rustls with AWS-LC, the CLI scanner, the gateway, and recorded TLS evidence.",
+  "name": "Aizen",
+  "answer": "Aizen is a Rust infrastructure for deploying and measuring post-quantum TLS on existing systems, with libraries, a scanning CLI, and a gateway built on rustls with AWS-LC. For scrapers, its scans record negotiated protocol version, named group, cipher suite, and certificate metadata, but TWSC has not tested it yet."
+ },
  "entities/akamai-v3-sensor-data.md": {
   "title": "Akamai v3 sensor data: two-step payload encryption",
   "description": "How Akamai v3 sensor data is encrypted: a PRNG shuffle seeded by a script hash, then a substitution seeded by the bm_sz cookie hash. Not yet tested.",
