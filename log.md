@@ -1757,3 +1757,12 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/tls-fingerprinting.md: 1 new source
 
+
+## [2026-12-13] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- bot-telemetry-2026 (tool) — bot-telemetry-2026
+
+Appended 1 sources to existing wiki pages:
+- concepts/bot-detection.md: 1 new source
+

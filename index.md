@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Visual maps and views
 
@@ -152,6 +152,7 @@ Last updated: 2026-12-12
 - [apiaxess](entities/apiaxess.md) — apiaxess is an open-source tool designed to capture, analyze, and interact with APIs from both mobile and web applications.
 - [apify](entities/apify.md) — Apify is highlighted as the best provider for LLMs and Markdown generation, offering turnkey web-to-LLM scrapers and pre-built actors.
 - [beautiful-code-screenshots-codeshot](entities/beautiful-code-screenshots-codeshot.md) — CodeShot is an API toolkit designed for developers and AI agents that facilitates code screenshotting, website scraping, and link preview generation.
+- [bot-telemetry-2026](entities/bot-telemetry-2026.md) — This is a research project that analyzes telemetry from headless browser sessions to understand bot detection mechanisms.
 - [botasaurus](entities/botasaurus.md) — Python scraping framework with decorator-based API. Works locally against Cloudflare/DataDome/Kasada. Fails from server (SwiftShader exposure).
 - [botdeflector-solver-chrome-extension](entities/botdeflector-solver-chrome-extension.md) — The BotDeflector Solver Chrome Extension is a tool designed to automatically detect and solve the BotDeflector captcha.
 - [browser-use](entities/browser-use.md) — Cloud browser automation with a low-level Chromium fork for stealth. Fully headless (81% block avoidance). Cloud runs one Firecracker microVM per session on regular EC2; $0.02/browser-hour, <400ms VM cold start.

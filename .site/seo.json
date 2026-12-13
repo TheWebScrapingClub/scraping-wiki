@@ -644,6 +644,12 @@
   "name": "Bot detection system",
   "answer": "A bot detection system separates real users from automation by combining many weak signals from the network, TLS, browser, and behavior into one risk score. For scrapers, the practical point is that contradictory signals, such as a Chrome User-Agent with a Node TLS fingerprint, raise that score. TWSC has not tested it yet."
  },
+ "entities/bot-telemetry-2026.md": {
+  "title": "bot-telemetry-2026: headless browser telemetry research",
+  "description": "Research on telemetry from 5,000+ headless browser sessions: navigator.webdriver, CDP checks, WebGL, timezone, ClientHello length, compared to human sessions.",
+  "name": "bot-telemetry-2026",
+  "answer": "bot-telemetry-2026 is a research project that analyzes telemetry from over 5,000 headless browser sessions to study how bot detection works. It compares signals like navigator.webdriver, CDP checks, WebGL renderer strings, and ClientHello lengths against verified human sessions with real pointer kinematics; TWSC has not tested it yet."
+ },
  "entities/botasaurus.md": {
   "title": "Botasaurus: Python stealth scraping, local vs server",
   "description": "Botasaurus decorators (@browser, @request, @task) and test results: it passed Cloudflare, DataDome and Kasada on a laptop but fails on cloud servers.",
