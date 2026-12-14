@@ -1766,3 +1766,12 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/bot-detection.md: 1 new source
 
+
+## [2026-12-14] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- t4xsuite (tool) — T4xSuite
+
+Appended 1 sources to existing wiki pages:
+- concepts/mobile-app-scraping.md: 1 new source
+

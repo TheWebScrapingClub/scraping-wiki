@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ## Visual maps and views
 
@@ -285,6 +285,7 @@ Last updated: 2026-12-13
 - [supercrawl](entities/supercrawl.md) — SuperCrawl is an open-source web crawler implemented in the Rust programming language.
 - [supreme-bot](entities/supreme-bot.md) — A Supreme bot is a tool designed to automate the process of purchasing items from the Supreme website.
 - [sytrafficmonitor](entities/sytrafficmonitor.md) — SyTrafficMonitor is a dashboard designed to run directly on MikroTik routers, offering real-time monitoring of Ethernet traffic, tracing of VLANs and PPPoE connections through bridges and ports, and a review of usage history and router alerts.
+- [t4xsuite](entities/t4xsuite.md) — T4xSuite is an open-source, non-root Android web security testing workbench.
 - [tadpole](entities/tadpole.md) — A language for writing declarative, modular scraping code.
 - [torgrid](entities/torgrid.md) — TorGrid is a self-healing, rotating proxy pool that provides access to a large number of Tor exit IP addresses.
 - [transparenttorproxy](entities/transparenttorproxy.md) — A Linux CLI utility that transparently routes all system traffic through the Tor network using nftab

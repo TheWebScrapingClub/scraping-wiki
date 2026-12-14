@@ -2012,6 +2012,12 @@
   "name": "SyTrafficMonitor",
   "answer": "SyTrafficMonitor is a dashboard that runs directly on MikroTik routers, showing live Ethernet traffic, VLAN and PPPoE tracing, usage history, and router alerts. It needs RouterOS 7.25 or later, with Web Proxy, Scheduler, and TCP port 8082. It is a network monitoring tool, not a scraping tool, and TWSC has not tested it."
  },
+ "entities/t4xsuite.md": {
+  "title": "T4xSuite: non-root Android HTTPS intercepting proxy",
+  "description": "Open-source Android proxy with Match & Replace, a multi-tab Repeater, an optional per-app local VPN and an AI assistant. Not yet tested by TWSC.",
+  "name": "T4xSuite",
+  "answer": "T4xSuite is an open-source, non-root Android web security testing workbench that works as an HTTP/HTTPS intercepting proxy, a Repeater, and an AI security assistant. Scrapers can use it to inspect and modify mobile app traffic with Match & Replace, via its own browser or a per-app local VPN, but TWSC has not tested it."
+ },
  "entities/tadpole.md": {
   "title": "Tadpole: declarative language for modular web scrapers",
   "description": "Tadpole is a language for declarative, modular scraping code that hides browser interaction. Covers module imports, a CLI example on Redfin and KDL syntax.",
