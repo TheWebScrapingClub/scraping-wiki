@@ -1775,3 +1775,14 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/mobile-app-scraping.md: 1 new source
 
+
+## [2026-12-15] update | Pass 3 source linking
+
+Created 2 new entity pages from orphan RELEVANT news:
+- cctoolify (tool) — CCToolify
+- rsim (tool) — rsim
+
+Appended 2 sources to existing wiki pages:
+- concepts/ai-scraping-assistants.md: 1 new source
+- concepts/proxy-fundamentals.md: 1 new source
+

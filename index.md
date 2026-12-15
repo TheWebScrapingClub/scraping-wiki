@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-14
+Last updated: 2026-12-15
 
 ## Visual maps and views
 
@@ -160,6 +160,7 @@ Last updated: 2026-12-14
 - [caelix](entities/caelix.md) — Caelix is an API that generates social media cards deterministically.
 - [camoufox](entities/camoufox.md) — Custom Firefox build. Best performer on strict Cloudflare/DataDome configs. Bypasses reCAPTCHA v3 (2025).
 - [canvas-fingerprint-defender](entities/canvas-fingerprint-defender.md) — A browser extension that defends against canvas fingerprinting.
+- [cctoolify](entities/cctoolify.md) — CCToolify is a macOS menu bar application designed for developers.
 - [cfsolve](entities/cfsolve.md) — cfsolve is a Rust library and command line tool designed to solve Cloudflare Turnstile widgets and challenge pages without requiring a full headless browser.
 - [chaser-oxide](entities/chaser-oxide.md) — A Rust-based fork of `chromiumoxide` for hardened, undetectable browser automation.
 - [cheerio](entities/cheerio.md) — A library used in the Node.js environment for parsing HTML and extracting data from web pages.
@@ -258,6 +259,7 @@ Last updated: 2026-12-14
 - [ricci-flow-ai-web-scraper](entities/ricci-flow-ai-web-scraper.md) — A Chrome extension for AI-powered web scraping that extracts data from websites and exports it to Ex
 - [roblox-captchav2-bypass](entities/roblox-captchav2-bypass.md) — This document describes a method and provides example code for bypassing the PerimeterX (HUMAN) press and hold captcha that Roblox uses for login and game joins.
 - [roxy](entities/roxy.md) — Roxy is a feature-rich RSS proxy written in Go that is designed to combine multiple RSS feeds into a single, queryable feed.
+- [rsim](entities/rsim.md) — rsim is a command-line interface (CLI) tool designed for context-window testing and simulation of AI agents.
 - [runo](entities/runo.md) — Runo is an open-source tool designed to extract structured, typed JSON from any URL based on a schema defined by the user.
 - [rustwright](entities/rustwright.md) — Rustwright is a browser automation library designed for Python and Node.js that maintains the familiar Playwright API while driving Chromium using a native Rust engine.
 - [scourjet](entities/scourjet.md) — ScourJet is a tool described as being able to describe data and provide datasets with values linked to their pages.

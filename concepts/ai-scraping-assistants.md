@@ -2,7 +2,7 @@
 name: ai-scraping-assistants
 type: concept
 first_seen: 2025-03-21
-last_updated: '2026-11-13'
+last_updated: '2026-12-15'
 sources:
 - cursor-mcp-web-scraping-assistant.md
 - claude-cursor-ai-scraping-assistant.md
@@ -20,6 +20,7 @@ sources:
 - carbonmeai-danwo.md
 - lastreload-mnemonic-proxy.md
 - graiz-kittybrowser.md
+- runtypelabs-rsim.md
 ---
 
 # AI Scraping Assistants

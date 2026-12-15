@@ -2,7 +2,7 @@
 name: proxy-fundamentals
 type: concept
 first_seen: 2022-09-11
-last_updated: '2026-12-09'
+last_updated: '2026-12-15'
 sources:
 - everything-about-proxies.md
 - choosing-proxy-provider-scraping.md
@@ -77,6 +77,7 @@ sources:
 - threatexpert-GuestGate.md
 - log-snowflake-on-a-pi-3.md
 - abdulkader-alrezej0-sy-traffic-monitor.md
+- cctoolify-com.md
 ---
 
 # Proxy Fundamentals

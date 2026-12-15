@@ -740,6 +740,12 @@
   "name": "Castle",
   "answer": "Castle is an anti-bot system used by X (formerly Twitter) that scores a token at each login step to detect automation. Its SDK collects device, environment, and interaction signals, and negative scores lead to login restrictions. TWSC has not tested it, and the source suggests Selenium with stealth plugins may still be flagged."
  },
+ "entities/cctoolify.md": {
+  "title": "CCToolify: macOS menu bar disk, port and proxy tool",
+  "description": "CCToolify is a macOS menu bar app with a disk cleaner, port manager, per-app network monitor and local proxy that exports API flows to Postman and JMeter.",
+  "name": "CCToolify",
+  "answer": "CCToolify is a macOS menu bar app for developers that combines disk cleaning, port management, network monitoring, and a local proxy that records HTTP and HTTPS API traffic. For scraping work, the proxy can decrypt traffic for chosen hosts and export flows to Postman or JMeter, though TWSC has not tested it yet."
+ },
  "entities/cfsolve.md": {
   "title": "cfsolve: Rust Cloudflare Turnstile and challenge solver",
   "description": "cfsolve is a Rust library and CLI that returns Turnstile tokens or cf_clearance cookies without a headless browser, using recorded browser profiles.",
@@ -1771,6 +1777,12 @@
   "description": "Roxy is a Go RSS proxy with no external dependencies that merges feeds into one, served as XML or JSON. Covers /add, /xml, /json and /refresh endpoints.",
   "name": "Roxy",
   "answer": "Roxy is an RSS proxy written in Go with no external dependencies that combines multiple RSS feeds into one queryable feed, handles CORS restrictions, and serves XML or JSON. For scraping, it only aggregates feeds through endpoints like /add, /xml, /json and /refresh, and TWSC has not tested it yet."
+ },
+ "entities/rsim.md": {
+  "title": "rsim: CLI to capture, replay and test LLM agent contexts",
+  "description": "rsim is a CLI that acts as a MITM proxy for OpenAI and Anthropic traffic, with replay, run comparison, re-scoring, forking, and JSON, JSONL and HTML reports.",
+  "name": "rsim",
+  "answer": "rsim is a command-line tool for context-window testing and simulation of AI agents, working as a man-in-the-middle proxy that records, replays, and fakes traffic to LLM providers such as OpenAI and Anthropic. It is not a scraping tool, and TWSC has not tested it yet."
  },
  "entities/runo.md": {
   "title": "Runo: LLM-based typed JSON extraction from any URL",
