@@ -1616,6 +1616,12 @@
   "name": "Proxy Server",
   "answer": "Proxy Server is the broker component of the vgaj/proxy project, which routes browser traffic through an Android phone's mobile data connection via the Proxy Exit app. It suits geo-restricted access when you have a trusted contact with a phone, and TWSC has not tested it yet."
  },
+ "entities/proxy-string.md": {
+  "title": "proxy-string: Python proxy URL parser and validator",
+  "description": "Python library that parses, validates and converts proxy strings. Covers HTTP and SOCKS4/5 protocols, input formats, export templates and Pydantic v2.",
+  "name": "proxy-string",
+  "answer": "proxy-string is a lightweight, type-safe Python library that parses, validates, and converts proxy connection data, using the WHATWG URL standard and supporting HTTP, HTTPS, SOCKS4, and SOCKS5. For scrapers it handles many input formats, including URLs, strings, dictionaries, JSON, and files. TWSC has not yet tested it."
+ },
  "entities/proxyboy.md": {
   "title": "ProxyBoy: Windows HTTP/HTTPS debugging proxy with AI",
   "description": "ProxyBoy is a Windows HTTP/HTTPS debugging proxy built on Electron and http-mitm-proxy, with a Copilot AI assistant. Not yet tested by TWSC.",

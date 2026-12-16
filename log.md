@@ -1786,3 +1786,14 @@ Appended 2 sources to existing wiki pages:
 - concepts/ai-scraping-assistants.md: 1 new source
 - concepts/proxy-fundamentals.md: 1 new source
 
+
+## [2026-12-16] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- proxy-string (library) — proxy-string
+
+Appended 3 sources to existing wiki pages:
+- concepts/bot-detection.md: 1 new source
+- concepts/proxy-fundamentals.md: 1 new source
+- entities/invisible-playwright.md: 1 new source
+

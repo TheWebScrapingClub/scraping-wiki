@@ -3,9 +3,10 @@ name: invisible-playwright
 type: entity
 category: browser
 first_seen: 2026-05-20
-last_updated: 2026-05-20
+last_updated: '2026-12-16'
 sources:
-  - feder-cr-invisibleplaywright.md
+- feder-cr-invisibleplaywright.md
+- benchmarks-open-scraping.md
 ---
 
 # invisible_playwright

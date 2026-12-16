@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 
 ## Visual maps and views
 
@@ -243,6 +243,7 @@ Last updated: 2026-12-15
 - [proxy-benchmark](entities/proxy-benchmark.md) — `proxy-benchmark` is a measurement harness designed to test various combinations of proxies, browser engines, and scraping targets to diagnose request failures.
 - [proxy-scraper-cli](entities/proxy-scraper-cli.md) — proxy-scraper-cli is a command-line tool written in Python designed to scrape and verify free HTTP, SOCKS4, and SOCKS5 proxies.
 - [proxy-server](entities/proxy-server.md) — A service that brokers connections between the browser and phone.
+- [proxy-string](entities/proxy-string.md) — Proxy-string is a lightweight, type-safe Python library designed for parsing, validating, and converting proxy server connection data.
 - [proxyboy](entities/proxyboy.md) — ProxyBoy is a Windows-native HTTP/HTTPS debugging proxy designed to capture, inspect, and modify network traffic, similar to tools like Charles Proxy or Proxyman.
 - [puppeteer](entities/puppeteer.md) — A Node.js library which provides a high-level API to control Chrome or Chromium over the DevTools Pr
 - [puppetflow](entities/puppetflow.md) — Puppetflow is a self-hosted browser automation platform designed for building, running, scheduling, and monitoring JavaScript workflows.
