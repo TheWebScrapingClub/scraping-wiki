@@ -2,7 +2,7 @@
 name: Bot Detection
 type: concept
 first_seen: 2024-01-01
-last_updated: '2026-12-16'
+last_updated: '2026-12-18'
 sources:
 - dbi-everything-about-user-agent.md
 - https://konstantinlebedev.com/bypassing-automated-traffic-detection/
@@ -49,6 +49,7 @@ sources:
 - proxea-proxea.md
 - nobotspls-research-bot-telemetry-2026-blob-main-NOTESmd.md
 - benchmarks-open-scraping.md
+- bot-detection-social-media.md
 ---
 
 # Bot Detection

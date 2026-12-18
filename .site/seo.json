@@ -2222,6 +2222,12 @@
   "name": "ZenRows Batch",
   "answer": "ZenRows Batch is an asynchronous scraping API that takes a list of URLs and one scraping configuration, then runs them as a single managed job with queuing, concurrency, retries, and result delivery. For scrapers, it returns a job ID with webhook or polling updates, though TWSC has not tested it yet."
  },
+ "entities/zoxy.md": {
+  "title": "zoxy: Zig reverse proxy and load balancer on io_uring",
+  "description": "zoxy is a Zig reverse proxy and load balancer on one io_uring loop. Covers its accept gate, TCP and HTTP health checks, and fault-injection simulator.",
+  "name": "zoxy",
+  "answer": "zoxy is a zero-allocation reverse proxy and load balancer written in Zig. It runs one thread per process on a single io_uring instance and sheds load with an accept gate that rejects requests with an RST or a 503 when full. TWSC has not tested it for scraping."
+ },
  "entities/zyte-api.md": {
   "title": "Zyte API: web unblocker, rendering modes and test results",
   "description": "Zyte API is a managed web unblocker with raw HTTP and browser rendering modes. Covers TWSC scores, Cloudflare and Kasada results, and per-request pricing.",

@@ -2,7 +2,7 @@
 name: Scraping Infrastructure
 type: concept
 first_seen: 2022-09-11
-last_updated: '2026-11-06'
+last_updated: '2026-12-18'
 sources:
 - the-costs-of-web-scraping.md
 - optimizing-costs-for-web-scraping.md
@@ -56,6 +56,7 @@ sources:
 - blog-residential-proxies-white-house-network.md
 - blog-where-residential-proxies-really-come-from.md
 - posts-2026-11-04-turning-a-cloud-serial-console-into-a-socks5-proxy.md
+- zoxy-io.md
 ---
 
 # Scraping Infrastructure

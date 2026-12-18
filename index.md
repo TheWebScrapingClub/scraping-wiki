@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
 ## Visual maps and views
 
@@ -306,6 +306,7 @@ Last updated: 2026-12-16
 - [x-twitter-ui-metrics](entities/x-twitter-ui-metrics.md) — x-twitter-ui-metrics is a GitHub repository containing Node.js, Go, and Python implementations designed to reconstruct and bypass X (formerly Twitter)'s UI metrics login flow challenge.
 - [xtreme-download-manager-xdm](entities/xtreme-download-manager-xdm.md) — Xtreme Download Manager (XDM) is a fast, resumable download accelerator and video downloader that supports torrents and one-click video grabbing from browsers.
 - [zenrows-batch](entities/zenrows-batch.md) — Zenrows Batch is an asynchronous scraping API designed to manage large URL lists as a single, managed job.
+- [zoxy](entities/zoxy.md) — zoxy is a zero-allocation reverse proxy and load balancer written in Zig, designed for high performance and efficient resource utilization.
 
 ### Web Unblockers
 - [Oxylabs Web Unblocker](entities/oxylabs-unblocker.md) — 96/100 overall. Cheapest on Kasada benchmark ($0.10/101 URLs). Best dashboard.
