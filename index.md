@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20
 
 ## Visual maps and views
 
@@ -164,6 +164,7 @@ Last updated: 2026-12-18
 - [cfsolve](entities/cfsolve.md) — cfsolve is a Rust library and command line tool designed to solve Cloudflare Turnstile widgets and challenge pages without requiring a full headless browser.
 - [chaser-oxide](entities/chaser-oxide.md) — A Rust-based fork of `chromiumoxide` for hardened, undetectable browser automation.
 - [cheerio](entities/cheerio.md) — A library used in the Node.js environment for parsing HTML and extracting data from web pages.
+- [chicane](entities/chicane.md) — Chicane is an open-source deception reverse proxy designed to divert AI attack agents and automated scanners.
 - [childflow](entities/childflow.md) — childflow is a per-command-tree network sandbox designed for Linux environments.
 - [clashmax](entities/clashmax.md) — ClashMax is a native macOS graphical client built with SwiftUI that serves as a Mihomo proxy client.
 - [cloudflare-workers](entities/cloudflare-workers.md) — Cloudflare Workers is a serverless platform that allows users to deploy scripts on Cloudflare's global network.

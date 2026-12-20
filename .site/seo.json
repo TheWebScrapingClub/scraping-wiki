@@ -764,6 +764,12 @@
   "name": "Cheerio",
   "answer": "Cheerio is a Node.js library that parses HTML and extracts data from web pages. It loads HTML into a structure that accepts jQuery-like selectors to target elements. TWSC has not tested it yet, so the page reports no results on blocking or detection."
  },
+ "entities/chicane.md": {
+  "title": "Chicane: deception reverse proxy against AI agents",
+  "description": "Open-source reverse proxy that serves decoy files, fake credentials and simulated writes to AI agents and scanners. Covers how it works and its limits.",
+  "name": "Chicane",
+  "answer": "Chicane is an open-source deception reverse proxy that sends AI attack agents and automated scanners to decoy files, fake credentials, and simulated writes while real users reach the application normally. For scrapers, it means probes of paths like .env may return synthetic data, so results can be fake. TWSC has not tested it yet."
+ },
  "entities/childflow.md": {
   "title": "childflow: Linux network sandbox for one command tree",
   "description": "childflow runs one command tree in an isolated Linux network context, forcing proxying without HTTP_PROXY or LD_PRELOAD. Two Linux backends.",
