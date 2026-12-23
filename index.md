@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-20
+Last updated: 2026-12-23
 
 ## Visual maps and views
 
@@ -228,6 +228,7 @@ Last updated: 2026-12-20
 - [mochi-js](entities/mochi-js.md) — mochi.js is a Bun-native, raw-CDP browser automation framework designed to create relationally-coherent fingerprints.
 - [mycel](entities/mycel.md) — Mycel is a fast, decentralized web crawler, indexer, and search engine implemented in a Rust binary.
 - [mysysinfo-api](entities/mysysinfo-api.md) — The MySysInfo API is a tool that provides system information gathered from the user's browser and device, including details such as the IP address, operating system, browser version, screen resolution, and device memory.
+- [nginr](entities/nginr.md) — nginr is a web server, reverse proxy, and load balancer written in Rust.
 - [nodejs-based-scraper](entities/nodejs-based-scraper.md) — A previous project mentioned in the series used NodeJS to collect temporary phone numbers and messag
 - [Nodriver](entities/nodriver.md) — Chrome automation without WebDriver layer. Passes CDP tests natively but cannot forge hardware fingerprint.
 - [obscrd](entities/obscrd.md) — An open-source content protection system for React that scrambles HTML and blocks AI crawlers.
@@ -293,6 +294,7 @@ Last updated: 2026-12-20
 - [tadpole](entities/tadpole.md) — A language for writing declarative, modular scraping code.
 - [torgrid](entities/torgrid.md) — TorGrid is a self-healing, rotating proxy pool that provides access to a large number of Tor exit IP addresses.
 - [transparenttorproxy](entities/transparenttorproxy.md) — A Linux CLI utility that transparently routes all system traffic through the Tor network using nftab
+- [trawl](entities/trawl.md) — Trawl is a self-hosted web scraping engine designed for applications and AI agents.
 - [twitter-generator](entities/twitter-generator.md) — A Python module designed to reverse-engineer and replicate X (formerly Twitter) login headers for automation.
 - [uaparser-js](entities/uaparser-js.md) — A JavaScript library recommended for parsing user agents to extract browser and OS information.
 - [undetected-chromedriver](entities/undetected-chromedriver.md) — Patched Selenium. Stagnant repo, succeeded by Nodriver/Zendriver.

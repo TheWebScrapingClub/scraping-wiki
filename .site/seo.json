@@ -1442,6 +1442,12 @@
   "name": "ncro",
   "answer": "ncro, short for Nix Cache Route Optimizer, is a small Rust HTTP proxy that sits between the nix-daemon and its configured substituters. It races all upstreams in parallel with HEAD requests on narinfo lookups, streams NAR bodies straight to the client, and keeps routes in SQLite; TWSC has not tested it yet."
  },
+ "entities/nginr.md": {
+  "title": "nginr: Rust web server, reverse proxy and load balancer",
+  "description": "nginr is a Rust web server, reverse proxy and load balancer with per-core workers, automatic HTTPS and built-in rate limiting. Not yet tested by TWSC.",
+  "name": "nginr",
+  "answer": "nginr is a web server, reverse proxy, and load balancer written in Rust that aims to pair nginx-style speed with Caddy-style ease of use. It uses one worker per CPU core, automatic HTTPS, and built-in rate limiting, but TWSC has not tested it, so scraping results are unknown."
+ },
  "entities/nodejs-based-scraper.md": {
   "title": "NodeJS-based scraper: collecting temporary phone numbers",
   "description": "A NodeJS scraper that collected 5,340 temporary phone numbers and 393,310 messages with sender data, used to analyze which sites and apps they target.",
@@ -2095,6 +2101,12 @@
   "description": "Linux CLI that sends all system traffic through Tor with nftables. Covers IP rotation, DNS and IPv6 leak prevention, atomic rules and a crash-safe lock file.",
   "name": "TransparentTorProxy",
   "answer": "TransparentTorProxy is a Linux command-line utility that uses nftables to route all system traffic through the Tor network, with DNS and IPv6 configured to prevent leaks. It supports IP rotation and global proxy toggling for privacy tasks, but TWSC has not tested it yet, so scraping results are unknown."
+ },
+ "entities/trawl.md": {
+  "title": "Trawl: self-hosted scraping engine with Camoufox fallback",
+  "description": "Trawl tiers from HTTP to Camoufox for challenges, with CLI, TypeScript SDK, Docker, FlareSolverr-compatible API, forward proxy and session reuse.",
+  "name": "Trawl",
+  "answer": "Trawl is a self-hosted scraping engine for applications and AI agents, with a CLI, a TypeScript SDK, and Docker support. It starts with plain HTTP, solves some challenges like ALTCHA and Friendly Captcha v1 locally, and falls back to Camoufox for harder ones. TWSC has not tested it yet."
  },
  "entities/twitter-generator.md": {
   "title": "twitter-generator: generate X login headers in Python",
