@@ -632,6 +632,12 @@
   "name": "CodeShot",
   "answer": "CodeShot is a REST API toolkit for developers and AI agents that generates code screenshots, scrapes URLs into clean markdown or text, captures webpage screenshots, and returns Open Graph link previews with one API key. For scraping, the /v1/scrape and /v1/webshot endpoints are the relevant ones, but TWSC has not tested it yet."
  },
+ "entities/betterwright.md": {
+  "title": "BetterWright: persistent Playwright browser for agents",
+  "description": "BetterWright is a persistent Playwright browser for AI agents, with CLI, MCP and SDK access, a credential vault and CAPTCHA integration. Not yet tested.",
+  "name": "BetterWright",
+  "answer": "BetterWright is a persistent, policy-guarded browser environment built on Playwright that gives AI agents continuous web access, with network controls, an encrypted credential vault, proof screenshots, and CAPTCHA solving integration. TWSC has not tested it yet, and its managed BetterChromium browser covers only macOS arm64, Linux x64, and Windows x64."
+ },
  "entities/blanktrace.md": {
   "title": "BlankTrace: Rust MITM proxy that randomizes fingerprints",
   "description": "BlankTrace is a Rust MITM proxy for Linux and macOS. Covers User-Agent and Accept-Language randomization, cookie stripping, domain blocking and CA setup.",
@@ -799,6 +805,12 @@
   "description": "ClashMax is a SwiftUI macOS client for Mihomo. Covers YAML profile import, proxy groups, rules, logs, system proxy and TUN modes, and the bundled core limit.",
   "name": "ClashMax",
   "answer": "ClashMax is a native macOS SwiftUI client for Mihomo that manages Clash/Mihomo YAML profiles, proxy groups, connections, rules, logs, and runtime modes, with system proxy and helper-backed TUN support. It has not been tested by TWSC, and the MVP supports only its bundled Mihomo core."
+ },
+ "entities/claude-ru-bridge.md": {
+  "title": "claude-ru-bridge: Russian to English proxy for Claude",
+  "description": "Local proxy and Claude Code plugin that translates Russian prompts to English, then back, to cut token costs while keeping prompt caching via SHA-256.",
+  "name": "claude-ru-bridge",
+  "answer": "claude-ru-bridge is a zero-dependency local proxy and Claude Code plugin that translates Russian prompts into English for the Claude API and translates responses back into Russian. It aims to cut token costs while keeping prompt cache hits through SHA-256 hashing, and it has not yet been tested by TWSC."
  },
  "entities/claw-patrol.md": {
   "title": "Claw Patrol: firewall for agent traffic, HCL rules",

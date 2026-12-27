@@ -1827,3 +1827,14 @@ Appended 2 sources to existing wiki pages:
 - concepts/proxy-fundamentals.md: 1 new source
 - concepts/web-unblockers.md: 1 new source
 
+
+## [2026-12-27] update | Pass 3 source linking
+
+Created 2 new entity pages from orphan RELEVANT news:
+- betterwright (browser) — BetterWright
+- claude-ru-bridge (tool) — claude-ru-bridge
+
+Appended 2 sources to existing wiki pages:
+- concepts/ai-scraping-assistants.md: 1 new source
+- concepts/proxy-fundamentals.md: 1 new source
+

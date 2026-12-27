@@ -2,7 +2,7 @@
 name: proxy-fundamentals
 type: concept
 first_seen: 2022-09-11
-last_updated: '2026-12-23'
+last_updated: '2026-12-27'
 sources:
 - everything-about-proxies.md
 - choosing-proxy-provider-scraping.md
@@ -81,6 +81,7 @@ sources:
 - sergey-scat-proxy-string.md
 - manifold-security-chicane.md
 - svviitzerland-nginr.md
+- uniteonline-claude-ru-bridge.md
 ---
 
 # Proxy Fundamentals

@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-23
+Last updated: 2026-12-27
 
 ## Visual maps and views
 
@@ -65,6 +65,7 @@ Last updated: 2026-12-23
 - [xcancel-com-antibot-captcha](entities/xcancel-com-antibot-captcha.md) — This page presents a CAPTCHA challenge requiring users to "Type the coloured characters." It includes an image for verification and provides options for retrying the challenge or obtaining a new image if the initial attempt does not match.
 
 ### Browsers
+- [betterwright](entities/betterwright.md) — BetterWright is a persistent, policy-guarded browser environment built on Playwright, designed to provide AI agents with continuous access to web pages.
 - [brave-browser](entities/brave-browser.md) — Brave is an 11-year-old, privacy-focused browser company.
 - [browserbase-chrome](entities/browserbase-chrome.md) — Browserbase Chrome is utilized for running real-browser Quality Assurance (QA) against deployed previews of projects.
 - [camoufox-reverse](entities/camoufox-reverse.md) — A Camoufox fork (WhiteNightShadow) that adds an engine-level PropertyTracer recording which DOM getters a page reads. A reverse-engineering instrument, not a stealth build. TWSC used it to watch Datadome read canvas/WebGL/navigator on leboncoin.
@@ -167,6 +168,7 @@ Last updated: 2026-12-23
 - [chicane](entities/chicane.md) — Chicane is an open-source deception reverse proxy designed to divert AI attack agents and automated scanners.
 - [childflow](entities/childflow.md) — childflow is a per-command-tree network sandbox designed for Linux environments.
 - [clashmax](entities/clashmax.md) — ClashMax is a native macOS graphical client built with SwiftUI that serves as a Mihomo proxy client.
+- [claude-ru-bridge](entities/claude-ru-bridge.md) — claude-ru-bridge is a zero-dependency local proxy and Claude Code plugin designed to translate Russian prompts and responses to and from English for Claude AI.
 - [cloudflare-workers](entities/cloudflare-workers.md) — Cloudflare Workers is a serverless platform that allows users to deploy scripts on Cloudflare's global network.
 - [cloudgrip](entities/cloudgrip.md) — CloudGrip is a lightweight, self-hosted AI proxy gateway and dashboard developed using Node.js, Express, and SQLite.
 - [coorl](entities/coorl.md) — Curl-compatible CLI that mimics Chrome's TLS (JA3/JA4) fingerprint. No browser, no JS. TLS-layer only. Narrower CLI peer to curl-cffi (by Konstantin Lebedev).
