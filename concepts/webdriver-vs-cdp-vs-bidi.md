@@ -2,7 +2,7 @@
 name: WebDriver vs CDP vs WebDriver BiDi
 type: concept
 first_seen: 2024-01-01
-last_updated: '2026-12-02'
+last_updated: '2026-12-28'
 sources:
 - webdriver-vs-cdp-vs-bidi.md
 - pydoll-webdriver-scraping.md
@@ -13,6 +13,8 @@ sources:
 - arcanemachine-pw-repl.md
 - blog-posts-puppeteer-vs-selenium.md
 - blog-new-headless-browsers-for-scraping-and-ai-agents.md
+- ai-browser-web-scraping-benchmark-2026-12-27-lightpanda-vs-kitesurf-vs-chromehtm.md
+- context-dot-dev-blood-browser.md
 ---
 
 # WebDriver vs CDP vs WebDriver BiDi

@@ -644,6 +644,12 @@
   "name": "BlankTrace",
   "answer": "BlankTrace is a Rust command-line MITM proxy and daemon for Linux and macOS that randomizes User-Agent and Accept-Language headers, strips cookies, and blocks trackers by domain regex. It listens on localhost:8080 and needs a manually installed CA certificate for HTTPS. TWSC has not tested it yet."
  },
+ "entities/blood-browser.md": {
+  "title": "Blood Browser: standalone headless browser for scraping",
+  "description": "Headless browser written in the Blood language. Covers JS rendering, text, link and JSON extraction, screenshots, PDFs, the MCP server and CPU limits.",
+  "name": "Blood Browser",
+  "answer": "Blood Browser is a headless browser built from scratch in the Blood programming language, with no Chromium install needed. It runs page JavaScript, extracts text, links, or JSON, takes screenshots, and makes PDFs, but TWSC has not tested it, and the released binary needs AVX2 on x64 or Armv8.2 on Arm64."
+ },
  "entities/bot-detection-system.md": {
   "title": "Bot detection system: layered signals and risk scoring",
   "description": "How a bot detection system combines IP reputation, ASN, TLS and HTTP/2 fingerprinting, and browser signals into a risk score that triggers an action.",

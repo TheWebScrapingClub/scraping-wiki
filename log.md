@@ -1838,3 +1838,13 @@ Appended 2 sources to existing wiki pages:
 - concepts/ai-scraping-assistants.md: 1 new source
 - concepts/proxy-fundamentals.md: 1 new source
 
+
+## [2026-12-28] update | Pass 3 source linking
+
+Created 1 new entity pages from orphan RELEVANT news:
+- blood-browser (browser) — Blood Browser
+
+Appended 3 sources to existing wiki pages:
+- concepts/webdriver-vs-cdp-vs-bidi.md: 2 new sources
+- entities/lightpanda.md: 1 new source
+

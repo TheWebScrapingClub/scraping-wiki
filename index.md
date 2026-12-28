@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Visual maps and views
 
@@ -66,6 +66,7 @@ Last updated: 2026-12-27
 
 ### Browsers
 - [betterwright](entities/betterwright.md) — BetterWright is a persistent, policy-guarded browser environment built on Playwright, designed to provide AI agents with continuous access to web pages.
+- [blood-browser](entities/blood-browser.md) — Blood Browser is a headless browser developed from scratch using the Blood programming language.
 - [brave-browser](entities/brave-browser.md) — Brave is an 11-year-old, privacy-focused browser company.
 - [browserbase-chrome](entities/browserbase-chrome.md) — Browserbase Chrome is utilized for running real-browser Quality Assurance (QA) against deployed previews of projects.
 - [camoufox-reverse](entities/camoufox-reverse.md) — A Camoufox fork (WhiteNightShadow) that adds an engine-level PropertyTracer recording which DOM getters a page reads. A reverse-engineering instrument, not a stealth build. TWSC used it to watch Datadome read canvas/WebGL/navigator on leboncoin.

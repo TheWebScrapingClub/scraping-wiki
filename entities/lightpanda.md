@@ -3,9 +3,10 @@ name: lightpanda
 type: entity
 category: browser
 first_seen: 2026-05-07
-last_updated: 2026-05-07
+last_updated: '2026-12-28'
 sources:
-  - lightpanda-io.md
+- lightpanda-io.md
+- ai-browser-web-scraping-benchmark-2026-12-27-lightpanda-vs-kitesurf-vs-chromehtm.md
 ---
 
 # Lightpanda
