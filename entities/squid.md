@@ -3,9 +3,10 @@ name: squid
 type: entity
 category: proxy-provider
 first_seen: 2026-05-29
-last_updated: 2026-05-29
+last_updated: '2026-12-29'
 sources:
-  - blog-look-ma-no-proxy.md
+- blog-look-ma-no-proxy.md
+- notes-squid-credentials-proxy.md
 ---
 
 # Squid

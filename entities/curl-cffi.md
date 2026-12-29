@@ -3,7 +3,7 @@ name: curl-cffi
 type: entity
 category: library
 first_seen: 2023-10-08
-last_updated: '2026-12-06'
+last_updated: '2026-12-29'
 sources:
 - three-web-scraping-tools-just-discovered.md
 - hybrid-scraping-camoufox-curl-cffi.md
@@ -16,6 +16,7 @@ sources:
 - http-caching-scraping.md
 - how-to-get-data-from-polymarket-fast.md
 - blog-posts-curl-cffi-web-scraping.md
+- blog-headless-browser-benchmark-real-web.md
 ---
 
 # curl-cffi

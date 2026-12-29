@@ -1848,3 +1848,12 @@ Appended 3 sources to existing wiki pages:
 - concepts/webdriver-vs-cdp-vs-bidi.md: 2 new sources
 - entities/lightpanda.md: 1 new source
 
+
+## [2026-12-29] update | Pass 3 source linking
+
+Appended 4 sources to existing wiki pages:
+- concepts/agent-sandboxing.md: 1 new source
+- concepts/http-performance.md: 1 new source
+- entities/curl-cffi.md: 1 new source
+- entities/squid.md: 1 new source
+
