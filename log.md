@@ -1857,3 +1857,14 @@ Appended 4 sources to existing wiki pages:
 - entities/curl-cffi.md: 1 new source
 - entities/squid.md: 1 new source
 
+
+## [2026-12-30] update | Pass 3 source linking
+
+Created 2 new entity pages from orphan RELEVANT news:
+- mistral (tool) — Mistral
+- ip123-ai-proxy (proxy-provider) — IP123 AI Proxy
+
+Appended 2 sources to existing wiki pages:
+- concepts/proxy-fundamentals.md: 1 new source
+- concepts/static-isp-proxies.md: 1 new source
+

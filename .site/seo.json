@@ -1202,6 +1202,12 @@
   "name": "invisible_playwright",
   "answer": "invisible_playwright is a patched Playwright replacement for Firefox that changes the browser at the C++ level, not in JavaScript, to pass advanced bot detection. It spoofs Navigator, screen, WebGL, Canvas, fonts, audio, WebRTC and timezone through preferences, but TWSC has not tested it yet."
  },
+ "entities/ip123-ai-proxy.md": {
+  "title": "IP123 AI Proxy: dedicated residential IPs for AI services",
+  "description": "IP123 AI Proxy rents dedicated static residential IPs over HTTP and SOCKS5 for ChatGPT, Claude and Gemini access. Not yet tested by TWSC.",
+  "name": "IP123 AI Proxy",
+  "answer": "IP123 AI Proxy sells dedicated static residential IPs as HTTP/SOCKS5 proxies, aimed at reaching AI services such as ChatGPT, Claude, and Gemini. Each IP is reserved for one user to avoid shared-pool bans, 403 errors, and Cloudflare 1020 blocks, but the claims are the vendor's and TWSC has not tested it."
+ },
  "entities/ipidea.md": {
   "title": "IPIDEA: residential proxy network built on Android botnet",
   "description": "IPIDEA is a residential proxy network that enrolled 9 million Android devices via SDKs in free apps, turning home IPs into exit nodes. Not yet tested by TWSC.",
@@ -1387,6 +1393,12 @@
   "description": "Midnight Mimosa is malware preinstalled in firmware of low-cost MediaTek Android phones. Covers ad fraud, silent installs, and residential proxy use.",
   "name": "Midnight Mimosa malware",
   "answer": "Midnight Mimosa malware is a campaign found in the firmware of low-cost Android phones with MediaTek chipsets, giving it system-level privileges to install apps silently, commit ad fraud, and turn devices into residential proxies. For scrapers, it shows where some residential proxy traffic can come from. TWSC has not tested it."
+ },
+ "entities/mistral.md": {
+  "title": "Mistral: LLM that flags proxy code in Eurobase deploys",
+  "description": "How Eurobase uses Mistral to classify container code as proxy, not proxy or unsure, with static checks, a two-stage review and known limitations.",
+  "name": "Mistral",
+  "answer": "Mistral is a language model Eurobase uses to read application code and label container deployments \"proxy,\" \"not proxy,\" or \"unsure,\" based on whether the client or the operator picks the outbound destination. TWSC has not tested it, and the source notes a small test set and says code review alone sometimes cannot settle a case."
  },
  "entities/mitmcloak.md": {
   "title": "mitmcloak: mitmproxy addon that mirrors TLS and HTTP/2",

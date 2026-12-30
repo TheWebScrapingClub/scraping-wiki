@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Visual maps and views
 
@@ -102,6 +102,7 @@ Last updated: 2026-12-29
 - [freesocks](entities/freesocks.md) — FreeSocks is a VPN designed for individuals whose internet access is censored, functioning as a privacy-respecting VPN in other regions.
 - [greyfox-community-edition](entities/greyfox-community-edition.md) — GreyFox Community Edition is a self-hosted AI traffic proxy and local operator console designed for teams seeking to control LLM token usage, enforce per-user limits, reuse exact cached responses, and maintain visibility into AI traffic within their own infrastructure.
 - [hysteria](entities/hysteria.md) — Hysteria is a powerful, lightning fast, and censorship-resistant proxy.
+- [ip123-ai-proxy](entities/ip123-ai-proxy.md) — IP123 AI Proxy offers dedicated residential IP addresses as HTTP/SOCKS5 proxies.
 - [ipidea](entities/ipidea.md) — A residential proxy network that enrolled 9 million Android devices into a botnet.
 - [IPXO](entities/ipxo.md) — IPv4 leasing marketplace; abuse.radar.com is its reporting surface; most static ISP proxy infrastructure traces back here.
 - [kampala](entities/kampala.md) — Kampala is a tool for intercepting and automating web traffic.
@@ -225,6 +226,7 @@ Last updated: 2026-12-29
 - [masterhttprelayvpn](entities/masterhttprelayvpn.md) — A domain-fronted HTTP/SOCKS5 proxy tool that tunnels traffic through Google Apps Script for scraping
 - [math-tanh](entities/math-tanh.md) — The implementation of the `Math.tanh` function varies between operating systems, which serves as a subtle signal for browser fingerprinting.
 - [medium-good-words-solver](entities/medium-good-words-solver.md) — Medium Good Words Solver is a Chrome extension designed to automate the process of playing and solving the "Good Words" game on Medium.
+- [mistral](entities/mistral.md) — Mistral is a language model used by Eurobase to analyze application code and determine if it functions as a proxy.
 - [mitmcloak](entities/mitmcloak.md) — mitmcloak is a drop-in mitmproxy addon designed to replace mitmproxy's upstream leg by mirroring the client's real TLS and HTTP/2 fingerprints.
 - [mitmproxy](entities/mitmproxy.md) — mitmproxy is a small interceptor written in Python used to build a proxy, exemplified by the `simple-proxy` project.
 - [mitty](entities/mitty.md) — Mitty is a transport-agnostic proxy RPC designed for executing method chains from any isolated context, such as Web Workers, browser Tabs, or Servers, utilizing lazy evaluation.
