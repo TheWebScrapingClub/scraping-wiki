@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-30
+Last updated: 2026-12-31
 
 ## Visual maps and views
 
@@ -244,6 +244,7 @@ Last updated: 2026-12-30
 - [php-webvpn](entities/php-webvpn.md) — PHP-WebVPN is a serverless tool that transforms standard PHP web hosting into a censorship-resistant stealth VPN and multi-protocol proxy.
 - [playwright](entities/playwright.md) — Microsoft browser automation. Detectable by default, patchable via Patchright/Undetected Playwright.
 - [pqcrypta-proxy](entities/pqcrypta-proxy.md) — PQCrypta Proxy is a Layer-7 reverse proxy written in Rust that supports HTTP/1.1, HTTP/2, HTTP/3/QUIC, and WebTransport.
+- [prismuv](entities/prismuv.md) — PrismUV is a privacy-focused, self-hosted, and cloud-based web analytics tool that uses a lightweight JavaScript script (around 4KB gzipped) to categorize incoming website traffic.
 - [propylea](entities/propylea.md) — Propylea is a sovereign, ultra-low-memory L7 reverse proxy, multi-domain SNI TLS multiplexer, and active perimeter defense gateway written in pure Rust.
 - [proxea](entities/proxea.md) — Proxea is a self-hosted defensive edge proxy designed to be untraceable by attackers.
 - [proxelar](entities/proxelar.md) — A Rust-based MITM proxy for intercepting and modifying HTTP/HTTPS traffic.

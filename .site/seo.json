@@ -1592,6 +1592,12 @@
   "name": "PQCrypta Proxy",
   "answer": "PQCrypta Proxy is a Rust Layer-7 reverse proxy supporting HTTP/1.1, HTTP/2, HTTP/3/QUIC, and WebTransport, with hybrid post-quantum TLS, JA3/JA4 fingerprinting, GeoIP blocking, a WAF, and a proof-of-work challenge. Scrapers may meet these defenses on sites running it, but TWSC has not tested it yet."
  },
+ "entities/prismuv.md": {
+  "title": "PrismUV: self-hosted analytics that sorts bot traffic",
+  "description": "PrismUV is a 4KB script that sorts traffic into clean humans, AI crawlers, suspect proxies and bots, with ASN and org-pattern proxy checks and scoring rules.",
+  "name": "PrismUV",
+  "answer": "PrismUV is a privacy-focused web analytics tool, self-hosted or cloud-based, that uses a 4KB gzipped script to sort traffic into clean humans, verified AI search crawlers, suspect proxies, and confirmed bots. It scores datacenter origin and headless clients, and exempts interactive VPN or Cloudflare WARP users. TWSC has not tested it yet."
+ },
  "entities/productivityproxy.md": {
   "title": "ProductivityProxy: local macOS proxy, graph policies",
   "description": "ProductivityProxy is a macOS menu bar app that runs a local proxy on mitmproxy. Policies are graphs of Python nodes, grouped in modes like Deep Work.",
