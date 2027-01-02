@@ -2,7 +2,7 @@
 name: VM-based JavaScript obfuscation
 type: concept
 first_seen: 2026-09-22
-last_updated: '2026-11-09'
+last_updated: '2027-01-02'
 sources:
 - https://github.com/Sec-CH-Lemon/google-search-guard-vm-reversing
 - https://igorkozlowski.substack.com/p/google-searchguard-anti-bot-system
@@ -13,6 +13,7 @@ sources:
 - devirtualizing-nike-vm-2.md
 - reverse-engineering-tiktok-vm-1.md
 - tackling-javascript-client-side-security-pt-1.md
+- 0xARYA-bet365-solver.md
 ---
 
 # VM-based JavaScript obfuscation

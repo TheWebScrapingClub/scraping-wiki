@@ -1877,3 +1877,16 @@ Created 1 new entity pages from orphan RELEVANT news:
 Appended 1 sources to existing wiki pages:
 - concepts/static-isp-proxies.md: 1 new source
 
+
+## [2027-01-02] update | Pass 3 source linking
+
+Created 3 new entity pages from orphan RELEVANT news:
+- bet365-solver (tool) — bet365-solver
+- rockstar-games-login-and-sign-up-bypass (tool) — Rockstar Games Login and Sign-Up Bypass
+- takionapi (tool) — TakionAPI
+
+Appended 5 sources to existing wiki pages:
+- concepts/bot-detection.md: 3 new sources
+- concepts/vm-based-javascript-obfuscation.md: 1 new source
+- entities/castle.md: 1 new source
+

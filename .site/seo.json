@@ -632,6 +632,12 @@
   "name": "CodeShot",
   "answer": "CodeShot is a REST API toolkit for developers and AI agents that generates code screenshots, scrapes URLs into clean markdown or text, captures webpage screenshots, and returns Open Graph link previews with one API key. For scraping, the /v1/scrape and /v1/webshot endpoints are the relevant ones, but TWSC has not tested it yet."
  },
+ "entities/bet365-solver.md": {
+  "title": "bet365-solver: generates the X-Net-Sync-Term header",
+  "description": "Rust tool that builds bet365's X-Net-Sync-Term header for sportsbook, members and casino logins by reversing its JavaScript VM, with known limitations.",
+  "name": "bet365-solver",
+  "answer": "bet365-solver is a Rust project that generates the X-Net-Sync-Term header bet365 requires on its sportsbook, members area, and casino login pages, by analyzing the site's custom JavaScript VM without running the original script. TWSC has not tested it, and it must replicate a sportsbook bug that truncates long push topic lists to 1,023 characters."
+ },
  "entities/betterwright.md": {
   "title": "BetterWright: persistent Playwright browser for agents",
   "description": "BetterWright is a persistent Playwright browser for AI agents, with CLI, MCP and SDK access, a credential vault and CAPTCHA integration. Not yet tested.",
@@ -1826,6 +1832,12 @@
   "name": "Roblox captchav2 bypass",
   "answer": "Roblox captchav2 bypass is a method, with example code, for getting past the PerimeterX (HUMAN) press and hold captcha Roblox uses for login and game joins. It needs a PX session, a proof of work solution, and a solve within about 100 seconds. TWSC has not tested it, and some accounts get Arkose or no captcha."
  },
+ "entities/rockstar-games-login-and-sign-up-bypass.md": {
+  "title": "Rockstar Games login bypass: Castle and reCAPTCHA v3",
+  "description": "Python scripts for Rockstar Games login and sign-up: Castle and reCAPTCHA Enterprise tokens, Chrome TLS, __cuid, proxy country and 1.500 errors.",
+  "name": "Rockstar Games Login and Sign-Up Bypass",
+  "answer": "Rockstar Games Login and Sign-Up Bypass is a set of Python scripts that get past Castle bot detection and reCAPTCHA v3 Enterprise on Rockstar account login and sign-up without a graphical browser. It needs both tokens, a Chrome TLS fingerprint, and a fixed proxy and __cuid. TWSC has not tested it yet."
+ },
  "entities/roxy.md": {
   "title": "Roxy: Go RSS proxy that merges feeds into one",
   "description": "Roxy is a Go RSS proxy with no external dependencies that merges feeds into one, served as XML or JSON. Covers /add, /xml, /json and /refresh endpoints.",
@@ -2095,6 +2107,12 @@
   "description": "Takion API solves anti-bot challenges server-side and returns tokens and cookies. Covers supported vendors (Cloudflare, Akamai, DataDome) and proxy use.",
   "name": "Takion API",
   "answer": "Takion API is a managed bypass service that solves anti-bot challenges server-side and returns tokens and cookies, so later requests get through without a headless browser. It covers Cloudflare, Akamai, DataDome, and others with one key and one POST per solve, but TWSC has not tested it yet."
+ },
+ "entities/takionapi.md": {
+  "title": "TakionAPI: Python API for DataDome and Forter bypass",
+  "description": "TakionAPI solves DataDome interstitial and slider challenges and generates Forter tokens via API calls, no browser. Includes SeatGeek login notes.",
+  "name": "TakionAPI",
+  "answer": "TakionAPI is a service with Python tools that handle DataDome and Forter anti-bot checks through API calls, so scrapers can skip a browser. It solves DataDome interstitial and slider challenges and generates Forter tokens, but TWSC has not tested it, and a `t:'bv'` response means the proxy IP is banned."
  },
  "entities/tanuki.md": {
   "title": "Tanuki: anonymization proxy for AI security testing",

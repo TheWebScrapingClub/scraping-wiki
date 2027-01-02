@@ -2,7 +2,7 @@
 name: Bot Detection
 type: concept
 first_seen: 2024-01-01
-last_updated: '2026-12-18'
+last_updated: '2027-01-02'
 sources:
 - dbi-everything-about-user-agent.md
 - https://konstantinlebedev.com/bypassing-automated-traffic-detection/
@@ -50,6 +50,9 @@ sources:
 - nobotspls-research-bot-telemetry-2026-blob-main-NOTESmd.md
 - benchmarks-open-scraping.md
 - bot-detection-social-media.md
+- blog-how-to-bypass-castle.md
+- blog-how-to-bypass-rockstar-login-castle.md
+- blog-how-to-bypass-seatgeek-datadome-forter.md
 ---
 
 # Bot Detection

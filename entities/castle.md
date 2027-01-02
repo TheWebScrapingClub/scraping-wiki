@@ -3,9 +3,10 @@ name: castle
 type: entity
 category: anti-bot
 first_seen: 2026-11-24
-last_updated: 2026-11-24
+last_updated: '2027-01-02'
 sources:
-  - blog-how-to-bypass-x-twitter-login.md
+- blog-how-to-bypass-x-twitter-login.md
+- blog-how-to-bypass-castle.md
 ---
 
 # Castle

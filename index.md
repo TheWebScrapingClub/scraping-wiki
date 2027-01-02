@@ -1,6 +1,6 @@
 # TWSC Wiki Index
 
-Last updated: 2026-12-31
+Last updated: 2027-01-02
 
 ## Visual maps and views
 
@@ -155,6 +155,7 @@ Last updated: 2026-12-31
 - [apiaxess](entities/apiaxess.md) — apiaxess is an open-source tool designed to capture, analyze, and interact with APIs from both mobile and web applications.
 - [apify](entities/apify.md) — Apify is highlighted as the best provider for LLMs and Markdown generation, offering turnkey web-to-LLM scrapers and pre-built actors.
 - [beautiful-code-screenshots-codeshot](entities/beautiful-code-screenshots-codeshot.md) — CodeShot is an API toolkit designed for developers and AI agents that facilitates code screenshotting, website scraping, and link preview generation.
+- [bet365-solver](entities/bet365-solver.md) — The bet365-solver is a Rust project designed to generate the `X-Net-Sync-Term` header required by bet365 for its sportsbook, members area, and casino login pages.
 - [bot-telemetry-2026](entities/bot-telemetry-2026.md) — This is a research project that analyzes telemetry from headless browser sessions to understand bot detection mechanisms.
 - [botasaurus](entities/botasaurus.md) — Python scraping framework with decorator-based API. Works locally against Cloudflare/DataDome/Kasada. Fails from server (SwiftShader exposure).
 - [botdeflector-solver-chrome-extension](entities/botdeflector-solver-chrome-extension.md) — The BotDeflector Solver Chrome Extension is a tool designed to automatically detect and solve the BotDeflector captcha.
@@ -267,6 +268,7 @@ Last updated: 2026-12-31
 - [reverse-socks-go](entities/reverse-socks-go.md) — reverse-socks-go is a high-performance reverse proxy cluster written in Go.
 - [ricci-flow-ai-web-scraper](entities/ricci-flow-ai-web-scraper.md) — A Chrome extension for AI-powered web scraping that extracts data from websites and exports it to Ex
 - [roblox-captchav2-bypass](entities/roblox-captchav2-bypass.md) — This document describes a method and provides example code for bypassing the PerimeterX (HUMAN) press and hold captcha that Roblox uses for login and game joins.
+- [rockstar-games-login-and-sign-up-bypass](entities/rockstar-games-login-and-sign-up-bypass.md) — This project provides Python scripts designed to bypass the security measures implemented by Rockstar Games for account login and sign-up processes.
 - [roxy](entities/roxy.md) — Roxy is a feature-rich RSS proxy written in Go that is designed to combine multiple RSS feeds into a single, queryable feed.
 - [rsim](entities/rsim.md) — rsim is a command-line interface (CLI) tool designed for context-window testing and simulation of AI agents.
 - [runo](entities/runo.md) — Runo is an open-source tool designed to extract structured, typed JSON from any URL based on a schema defined by the user.
@@ -298,6 +300,7 @@ Last updated: 2026-12-31
 - [sytrafficmonitor](entities/sytrafficmonitor.md) — SyTrafficMonitor is a dashboard designed to run directly on MikroTik routers, offering real-time monitoring of Ethernet traffic, tracing of VLANs and PPPoE connections through bridges and ports, and a review of usage history and router alerts.
 - [t4xsuite](entities/t4xsuite.md) — T4xSuite is an open-source, non-root Android web security testing workbench.
 - [tadpole](entities/tadpole.md) — A language for writing declarative, modular scraping code.
+- [takionapi](entities/takionapi.md) — TakionAPI is a service that provides Python tools designed to bypass anti-bot systems like DataDome and Forter, specifically for web scraping purposes.
 - [torgrid](entities/torgrid.md) — TorGrid is a self-healing, rotating proxy pool that provides access to a large number of Tor exit IP addresses.
 - [transparenttorproxy](entities/transparenttorproxy.md) — A Linux CLI utility that transparently routes all system traffic through the Tor network using nftab
 - [trawl](entities/trawl.md) — Trawl is a self-hosted web scraping engine designed for applications and AI agents.
